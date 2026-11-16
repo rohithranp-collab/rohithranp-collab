@@ -16,15 +16,13 @@ Engineer ### 🛠️ Tech Stack
 ### 🚀 Featured Projects - **AI Personal Assistant** – An AI-powered assistant using automation. - **Smart Bus Stop Monitoring** – A smart monitoring system. - **Web Development Projects** – Responsive websites using HTML, CSS and JavaScript. ### 📊 GitHub
 Statistics
 
-<p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=rohithranp-collab&show_icons=true&theme=tokyonight" />
-</p>
+
 
 <p align="center">
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=rohithranp-collab&theme=tokyonight" />
 </p>
 
-### 🌐 Connect With Me
+🌐 Connect With Me
 
 <p align="left">
     <a href="https://github.com/rohithranp-collab">
@@ -32,8 +30,15 @@ Statistics
     </a>
     <a href="https://www.linkedin.com/in/rohith-r-47275834a">
         <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=night" />
+
+    </a>
+
+    <a href="https://leetcode.com/u/Rohith_leetcoder">
+        <img src="https://img.shields.io/badge/LeetCode-FFD43D?style=for-the-badge&logo=leetcode&logoColor=black" />
+
     </a>
 </p>
+
 
 ---
 
