@@ -31,12 +31,8 @@ Statistics
     <a href="https://www.linkedin.com/in/rohith-r-47275834a">
         <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=night" />
 
-    </a>
-
-    <a href="https://leetcode.com/u/Rohith_leetcoder">
-        <img src="https://img.shields.io/badge/LeetCode-FFD43D?style=for-the-badge&logo=leetcode&logoColor=black" />
-
-    </a>
+    
+    
 </p>
 
 
