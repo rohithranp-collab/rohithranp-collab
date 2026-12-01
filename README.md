@@ -1,30 +1,189 @@
-<h1 align="center">Hi 👋, I'm Rohith R</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<!-- ===================== HEADER ===================== -->
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rohithranp-collab&label=Profile%20views&color=0e75b6&style=flat" alt="rohithranp-collab" /> </p>
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=260&section=header&text=ROHITH%20R&fontSize=80&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=I%20don%27t%20just%20code%2C%20I%20VIBE%20CODE%20✨&descAlignY=60&descSize=24"
+        width="100%" alt="banner" />
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rohithranp-collab" alt="rohithranp-collab" /></a> </p>
+    <a href="https://github.com/rohith_shetty_45">
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=700&height=60&lines=Hey+👋+I'm+ROHITH;Vibe+Coder+%7C+AI+Builder;Full+Stack+Developer;Building+CashFlowOS+🚀"
+            alt="Typing SVG" />
+    </a>
 
-<p align="left"> <a href="https://twitter.com/rohithr4279" target="blank"><img src="https://img.shields.io/twitter/follow/rohithr4279?logo=twitter&style=for-the-badge" alt="rohithr4279" /></a> </p>
+    <br/>
 
-- 📫 How to reach me **rohithranp@gmail.com**
+    <img src="https://img.shields.io/badge/I_don't_just_code-I_VIBE_CODE_✨-a855f7?style=for-the-badge&labelColor=0d1117" />
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/rohithr4279" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="rohithr4279" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/rohith r" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rohith r" height="30" width="40" /></a>
-<a href="https://instagram.com/rohith_shetty_45" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rohith_shetty_45" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/rohithr7390" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="rohithr7390" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/rohithranp" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="rohithranp" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/rohith_leetcoder" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="rohith_leetcoder" height="30" width="40" /></a>
-<a href="https://discord.gg/rohithr0087" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="rohithr0087" height="30" width="40" /></a>
-</p>
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rohithranp-collab&show_icons=true&locale=en&layout=compact" alt="rohithranp-collab" /></p>
+<!-- ===================== IMAGE + STATUS ===================== -->
+<div align="center">
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rohithranp-collab&show_icons=true&locale=en" alt="rohithranp-collab" /></p>
+    <img src="https://github.com/rohith_shetty_45.png" width="200" style="border-radius:50%; border: 4px solid #a855f7; box-shadow: 0 0 30px #a855f7;" alt="Rohith" />
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rohithranp-collab&" alt="rohithranp-collab" /></p>
+    <h2>Rohith R <sub>(Rohith Shetty)</sub></h2>
+
+    <b>Vibe Coder | AI Builder | Full Stack Developer | Building CashFlowOS</b>
+    <br/> 📍 Bengaluru, Karnataka, India
+
+    <br/><br/>
+
+    <img src="https://img.shields.io/badge/🟢_Status-Currently_building_AI_Financial_OS_🚀-00f0ff?style=for-the-badge&labelColor=0d1117" />
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<!-- ===================== SOCIALS ===================== -->
+<div align="center">
+
+    ## 🌐 Let's Connect
+
+    <a href="https://instagram.com/rohith_shetty_45"><img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+
+    <a href="https://linkedin.com/in/rohith-shetty-45"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+    <a href="https://twitter.com/rohith_shetty_45"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+    <br/>
+    <a href="https://facebook.com/profile.php?id=61574768324881"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+    <a href="mailto:rohithranp@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+    <a href="https://YOUR-PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-a855f7?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<!-- ===================== ABOUT ===================== -->
+<div align="center">
+
+    ## 👨‍💻 About Me (as code)
+
+</div>
+
+```javascript const rohith = { name: "Rohith R", alias: "Rohith Shetty", location: "Bengaluru, India 🇮🇳", code: ["Python", "JavaScript", "TypeScript", "Next.js", "FastAPI"], vibe: "100%", coffee: "Infinite ☕", currentFocus: "AI + FinTech + Jarvis-Application
++ Smart-BUs-Crowd-Management ", currentlyBuilding: "CashFlowOS 🚀", motto: "Code with Vibes, Ship with Speed, Glow with AI ✨", askMeAbout: ["AI apps", "Vibe coding", "Predictive models", "Shipping fast"], funFact: "I built an AI Financial OS in 1 day
+🤯" }; ```
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<!-- ===================== PROJECTS ===================== -->
+<div align="center">
+
+    ## 🚀 Featured Projects
+
+    <a href="https://github.com/rohith_shetty_45/cashflow-os">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=rohith_shetty_45&repo=cashflow-os&theme=radical&bg_color=0d1117&border_color=a855f7" />
+    </a>
+
+    ⭐ **CashFlowOS** — AI-Powered Personal Financial Operating System
+    <br/>
+    <sub>Predictive Cash Flow • Prophet • Isolation Forest (Anomaly Detection)</sub>
+
+    <br/><br/>
+
+    <table>
+        <tr>
+            <td align="center" width="50%">
+
+                ### 📝 Notepad HTML Premium Windows 11 Notepad Clone
+
+                <a href="https://github.com/rohith_shetty_45/notepad-html">
+                    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rohith_shetty_45&repo=notepad-html&theme=radical&bg_color=0d1117&border_color=00f0ff" />
+                </a>
+
+            </td>
+            <td align="center" width="50%">
+
+                ### 🌍 AI Multi-Language App 5 Languages: English, Hindi, Kannada
+
+                <a href="https://github.com/rohith_shetty_45/ai-multilanguage-app">
+                    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rohith_shetty_45&repo=ai-multilanguage-app&theme=radical&bg_color=0d1117&border_color=ff0080" />
+                </a>
+
+            </td>
+        </tr>
+    </table>
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<!-- ===================== TECH STACK ===================== -->
+<div align="center">
+
+    ## 🛠️ Tech Stack
+
+    <img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,fastapi,nodejs,html,css,tailwind,mongodb,mysql,git,github,vscode&theme=dark" />
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<!-- ===================== ACHIEVEMENTS ===================== -->
+<div align="center">
+
+    ## 🏆 Achievements | | | |---|---| | 🏆 | Built an **AI Financial OS in 1 day** with Antigravity + Claude | | 🚀 | **5 languages** supported in one app | | 🔥 | **100% Vibe Coding** — no manual coding | | 📈 | Predictive Cash Flow model with **87% accuracy**
+    | | 💡 | **Hackathon-ready** projects |
+
+    <br/>
+
+    <img src="https://github-profile-trophy.vercel.app/?username=rohith_shetty_45&theme=radical&row=1&margin-w=15" />
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<!-- ===================== GITHUB STATS ===================== -->
+<div align="center">
+
+    ## 📊 GitHub Stats
+
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=rohith_shetty_45&show_icons=true&theme=radical&bg_color=0d1117&border_color=a855f7" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohith_shetty_45&layout=compact&theme=radical&bg_color=0d1117&border_color=00f0ff" />
+
+    <br/>
+
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=rohith_shetty_45&theme=radical&background=0d1117&border=a855f7" />
+
+    <br/><br/>
+
+    <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="snake" />
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<!-- ===================== QUOTE + VISITORS ===================== -->
+<div align="center">
+
+    ## 💬 Vibe Quote
+
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=4000&pause=1000&color=00F0FF&center=true&vCenter=true&width=700&lines=Code+with+Vibes,+Ship+with+Speed,+Glow+with+AI+✨" />
+
+    <br/>
+
+    <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400" alt="coding" />
+
+    <br/><br/>
+
+    <img src="https://komarev.com/ghpvc/?username=rohith_shetty_45&label=Profile+Views&color=blueviolet&style=for-the-badge" />
+
+</div>
+
+<!-- ===================== FOOTER ===================== -->
+<div align="center">
+
+    <br/> ## Let's Build Something Insane Together 🚀
+
+    <a href="https://instagram.com/rohith_shetty_45">
+        <img src="https://img.shields.io/badge/DM_Me_on_Instagram-@rohith__shetty__45-E1306C?style=for-the-badge&logo=instagram&logoColor=white" />
+    </a>
+
+    <br/><br/>
+
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=FF0080&center=true&vCenter=true&width=500&lines=Made+with+❤️+%2B+AI+%2B+Vibe+Coding" />
+
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,24&height=140&section=footer&animation=twinkling" width="100%" alt="footer" />
+
+</div>
